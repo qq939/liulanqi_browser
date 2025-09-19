@@ -1,13 +1,13 @@
 # 京东模块主程序
-from .jd_browser import JDAutomation
+from .jd_playwright import JDPlaywright
 
 def run_jd_automation():
     """运行京东自动化程序"""
-    print("启动京东自动化程序...")
+    print("启动京东自动化程序 (Playwright版本)...")
     print("该程序将自动在京东网站搜索并下单一款常用牙膏")
     
     # 创建京东自动化实例
-    jd = JDAutomation(headless=False)
+    jd = JDPlaywright(headless=False)
     
     try:
         # 登录

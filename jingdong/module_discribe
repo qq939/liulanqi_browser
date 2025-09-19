@@ -1,2 +1,4 @@
-www.jd.com
+目标网站：www.jd.com
+技术展：使用playwright，参考github项目Playwright MCP
+测试案例：
 1.在京东下单一款最常用的牙膏
